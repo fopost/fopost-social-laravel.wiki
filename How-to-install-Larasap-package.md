@@ -4,7 +4,7 @@ To install Larasap package you should do two-step:
 
 ```composer require toolkito/larasap```
 
-Step 2: Run the command below to publish the package config file in config\larasap.php
+**Step 2: Run the command below to publish the package config file in config\larasap.php**
 
 ```php artisan vendor:publish — tag=larasap```
 
